@@ -1,0 +1,1 @@
+5ab61dfbeb27a798cb49d436b15cc54cf459647afa43dee4ef3459d76a14ea89 vendor.aks.gamepad@1.0::IGamepad
